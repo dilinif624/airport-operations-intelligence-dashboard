@@ -1,0 +1,62 @@
+# Airport Operations Intelligence Dashboard
+
+## Overview
+
+This project is an interactive Business Intelligence dashboard developed using Microsoft Power BI to monitor and analyze airport operational performance through visual analytics and key performance indicators (KPIs).
+
+## Features
+
+- Flight Performance Monitoring
+- Passenger Traffic Analysis
+- Airline Delay Analysis
+- Weather Impact Analysis
+- Operational Issue Tracking
+- Live Flight Location Mapping
+- Interactive Filters & Slicers
+- KPI Cards and Visual Reports
+
+## Dashboard Preview
+
+> Add a screenshot of the dashboard here.
+
+## Technologies
+
+- Microsoft Power BI
+- DAX
+- Data Visualization
+- Business Intelligence
+
+## Dataset
+
+The dashboard uses a simulated airport operational dataset containing:
+
+- Flight Details
+- Passenger Information
+- Airline Performance
+- Flight Status
+- Weather Conditions
+- Delay Metrics
+- Operational Alerts
+
+## Repository Contents
+
+- `BIA_CMB_Airport_Operations_Dashboard.pbix`
+- `BIA_CMB_Dataset.csv`
+- `BIA_CMB_Data_Dictionary.pdf`
+
+## Skills Demonstrated
+
+- Business Intelligence
+- Dashboard Development
+- KPI Reporting
+- Data Visualization
+- Data Analysis
+- Interactive Reporting
+
+## Author
+
+**Dilini Fernando**
+
+LinkedIn: https://linkedin.com/in/dilini-fernando-d624
+
+GitHub: https://github.com/dilinif624
